@@ -12,7 +12,7 @@ authors:
     given-names: Bryan
 type: software
 license: Apache-2.0
-repository-code: "https://github.com/ehrlich-b/sequential-products-lean"
+repository-code: "https://ehrlich.dev/research/sequential-products-lean"
 keywords:
   - Lean 4
   - Mathlib
